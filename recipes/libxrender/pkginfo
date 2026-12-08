@@ -1,0 +1,7 @@
+PKG=SSTxrnd
+NAME=libXrender - X Render extension client library
+VERSION=0.9.7
+ARCH=sparc
+CATEGORY=application
+BASEDIR=/
+VENDOR=SST

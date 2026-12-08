@@ -1,0 +1,7 @@
+pkg_code=SSTxrnd
+display_name=libXrender
+description=X Render extension client library (anti-aliased font compositing protocol)
+category=libraries
+homepage=https://www.x.org/
+
+expected_outputs=library,headers
